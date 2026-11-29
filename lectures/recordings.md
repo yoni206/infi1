@@ -11,3 +11,5 @@
 | 8 | 10.11.2026 | אין הקלטה |
 | 9 | 17.11.2026 | [צפייה](https://biu-ac-il.zoom.us/rec/share/xZsdAG25NTl4tdJOZH79NsvYqEAPG1u56VRaO8kPk6CW37MllhuauVLfxMbweLMM.wAu2XwCScDxiW7uc) |
 | 10 | 18.11.2026 | [צפייה](https://biu-ac-il.zoom.us/rec/share/FMo2fnwIi1BKPvM_sWTCGeoJhZq26qmwXLXV1ANnjmWd4UuAoXp94XjtXs_OcrNB.6EYBjQN1k7EPgEEo) |
+| 11 | 24.11.2026 | [צפייה](https://biu-ac-il.zoom.us/rec/share/cI-s9NBD5fXaeGElq5vyU-eQ_SuoROLQ2GF9ots0adNVuI6B9fsx2cBp3nxwgjTe.6aMzi1tpz6RGYSXK) |
+| 12 | 25.11.2026 | [צפייה](https://biu-ac-il.zoom.us/rec/share/PG_zNE73W1tRfqi4xFjRThapl2MJSzEEhVcunutwmk-XIkFDwTTUZInw7_mq2NyP.jKKSFeJFPS5wvI-t) |
