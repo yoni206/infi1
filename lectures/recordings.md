@@ -13,3 +13,5 @@
 | 10 | 18.11.2026 | [צפייה](https://biu-ac-il.zoom.us/rec/share/FMo2fnwIi1BKPvM_sWTCGeoJhZq26qmwXLXV1ANnjmWd4UuAoXp94XjtXs_OcrNB.6EYBjQN1k7EPgEEo) |
 | 11 | 24.11.2026 | [צפייה](https://biu-ac-il.zoom.us/rec/share/cI-s9NBD5fXaeGElq5vyU-eQ_SuoROLQ2GF9ots0adNVuI6B9fsx2cBp3nxwgjTe.6aMzi1tpz6RGYSXK) |
 | 12 | 25.11.2026 | [צפייה](https://biu-ac-il.zoom.us/rec/share/PG_zNE73W1tRfqi4xFjRThapl2MJSzEEhVcunutwmk-XIkFDwTTUZInw7_mq2NyP.jKKSFeJFPS5wvI-t) |
+| 13 | 01.12.2026 | [צפייה](https://biu-ac-il.zoom.us/rec/share/in_s2D6x1rwf-FMM-Tb5yvNH14wWZUY_OYfYl_oGhC4z5pTFVVfCdJHVXQNgfrlU.qCbKFunYmu88B8fd) |
+| 14 | 02.12.2026 | [צפייה](https://biu-ac-il.zoom.us/rec/share/WyiuAMPTJWIWhZgYbxREc5GxuQ4RzOTqWzEZzO5M6NSBqTxYhJcst8QOh0kLMQmS.c9dpWoGJmpV8KOnK) |
