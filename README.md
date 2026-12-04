@@ -410,11 +410,11 @@
   <td><ul dir="rtl">
     <li>חח"ע, על, הפיכה</li>
     <li>הגדרת ‎log‎</li>
+    <li>הפונקציות arcsin, arccos, arctan</li>
   </ul></td>
   <td><ul dir="rtl">
     <li>הפיכה ⇔ חח"ע ועל</li>
     <li>משפט הפונקציה ההופכית (רציפות ההופכית של מונוטונית רציפה)</li>
-    <li>arcsin, arccos, arctan</li>
   </ul></td>
 </tr>
 <tr><th colspan="6">חלק V — נגזרות (21–25)</th></tr>
