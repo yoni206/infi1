@@ -1,0 +1,54 @@
+\documentclass{infi-ex}
+
+\exnumber{10}
+\extopic{טורים כלליים}
+
+\begin{document}
+\makeextitle
+
+\begin{question}
+\begin{parts}
+  \item יהיו $\sum_{n=1}^\infty a_n,\ \sum_{n=1}^\infty b_n$ טורים חיוביים מתבדרים. הוכיחו/הפריכו: $\sum_{n=1}^\infty a_nb_n$ מתבדר.
+  \item יהיו $\sum_{n=1}^\infty a_n$, $\sum_{n=1}^\infty b_n$ טורים חיוביים. נתון כי $\sum_{n=1}^\infty a_n^2$, $\sum_{n=1}^\infty b_n^2$ מתכנסים.\\
+    הוכיחו/הפריכו: $\sum_{n=1}^\infty a_nb_n$ מתכנס.
+
+    (רמז: לכל $a,b\in\R$ מתקיים $0\le(a-b)^2=a^2-2ab+b^2$ לכן $2ab\le a^2+b^2$)
+  \item יהי $\sum_{n=1}^\infty a_n^2$ טור מתכנס. הוכיחו/הפריכו: $\sum_{n=1}^\infty\frac{a_n}{n}$ מתכנס בהחלט.
+
+    (רמז: סעיף ב')
+\end{parts}
+\end{question}
+
+\begin{question}
+עבור כל טור קבעו האם הוא מתכנס בהחלט, מתכנס בתנאי, או מתבדר:
+\begin{parts}
+  \item $\displaystyle\sum_{n=1}^\infty\frac{\sin(n)\cos(n^2)\sin(n^3)}{n\sqrt n}$
+  \item $\displaystyle\sum_{n=1}^\infty(-1)^{n+1}\frac{n!}{3^n}$
+  \item $\displaystyle\sum_{n=1}^\infty(-1)^n\frac{(n!)^3}{(3n)!}$
+  \item $\displaystyle\sum_{n=1}^\infty\frac{(-1)^n}{\ln(n!)}$
+
+    רמז: $n!<n^n$
+  \item $\displaystyle\sum_{n=1}^\infty\frac{(-1)^n}{2^n}\cdot\left(1-\cos\left(\frac2n\right)\right)^n$
+  \item $\displaystyle\sum_{n=1}^\infty(-1)^n\left(\frac{n}{n+1}\right)^{n^2}$
+  \item $\displaystyle\sum_{n=1}^\infty\frac{n^n}{(n+1)^{n+1}}$ \quad רמז: מבחן השוואה שני
+  \item $\displaystyle\sum_{n=1}^\infty(-1)^n\left(\sqrt{n+5}-\sqrt{n+4}\right)$
+\end{parts}
+\end{question}
+
+\begin{question}
+עבור אילו ערכי $\alpha$ הטור הבא מתכנס בהחלט? מתכנס בתנאי? מתבדר?
+\[ \sum_{n=1}^\infty\frac{(-1)^{n+1}}{(2n-1)^\alpha} \]
+\end{question}
+
+\begin{question}[תרגיל רשות – לא להגשה]
+\begin{parts}
+  \item יהי $\sum_{n=1}^\infty a_n$ טור חיובי. נניח שקיים $p$ כך שע"י מבחן השוואה שני עם $\sum_{n=1}^\infty\frac{1}{n^p}$ ניתן להסיק ש־$\sum_{n=1}^\infty a_n$ מתבדר.
+    הראו שניתן להוכיח שהוא מתבדר גם ע"י השוואה עם $\sum_{n=1}^\infty\frac1n$.
+  \item יהי $\sum_{n=1}^\infty a_n$ טור חיובי. נניח שקיים $p$ כך שע"י מבחן השוואה שני עם $\sum_{n=1}^\infty\frac{1}{n^p}$ ניתן להסיק ש־$\sum_{n=1}^\infty a_n$ מתכנס.
+    הראו שניתן להוכיח שהוא מתכנס גם ע"י השוואה עם כל טור מהצורה $\sum_{n=1}^\infty\frac{1}{n^q}$ עבור $1<q<p$.
+  \item תנו דוגמא לטור חיובי מתבדר שלא ניתן להוכיח שהוא מתבדר ע"י מבחן השוואה שני עם טור מהצורה $\sum_{n=1}^\infty\frac{1}{n^p}$.
+  \item תנו דוגמא לטור חיובי מתכנס שלא ניתן להוכיח שהוא מתכנס ע"י מבחן השוואה שני עם טור מהצורה $\sum_{n=1}^\infty\frac{1}{n^p}$.
+\end{parts}
+\end{question}
+
+\end{document}
