@@ -459,6 +459,7 @@
     <li>הנגזרת ‎(x^c)′‎</li>
     <li>גזירת ‎f^g‎</li>
     <li>נגזרת ההופכית</li>
+    <li>הנגזרת ‎(ln x)′‎ (מנגזרת ההופכית)</li>
     <li>נגזרות arcsin, arccos, arctan</li>
   </ul></td>
 </tr>
