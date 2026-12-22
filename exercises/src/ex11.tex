@@ -1,0 +1,64 @@
+\documentclass{infi-ex}
+
+\exnumber{11}
+\extopic{גבולות של פונקציות}
+
+\begin{document}
+\makeextitle
+
+\begin{question}
+הוכיחו לפי הגדרת הגבול לפי קושי ($\epsilon/\delta$):
+\begin{parts}
+  \item $\lim_{x\to3}2x-17=-11$
+  \item $\lim_{x\to2}\frac{x^2+2x+3}{x^2+7}=1$
+  \item $\lim_{x\to3}x^2=9$
+  \item $\lim_{x\to-1}\frac{x-8}{x+4}=-3$
+  \item $\lim_{x\to1}\frac{x^2+1}{2x^2+3}=\frac25$
+  \item $\lim_{x\to2}\frac{x+3}{2x-3}=5$
+  \item $\lim_{x\to2}x^3=8$ (סעיף בונוס – 5 נקודות)
+  \item $\lim_{x\to1}\frac{x^4+3}{3x^4+21}=\frac16$ (סעיף בונוס – 5 נקודות)
+\end{parts}
+\end{question}
+
+\begin{question}
+תהי
+\[ f(x)=\begin{cases}x^2+3 & x\ne6\\ 15 & x=6\end{cases} \]
+הוכיחו לפי הגדרת הגבול לפי קושי ($\epsilon/\delta$) ש־$\lim_{x\to6}f(x)=39$.
+\end{question}
+
+\begin{question}
+תהי
+\[ f(x)=\begin{cases}x^2 & x<3\\ 2x+3 & x\ge3\end{cases} \]
+\begin{parts}
+  \item הוכיחו לפי הגדרת הגבול של קושי ($\epsilon/\delta$) ש־$\lim_{x\to3}f(x)=9$.
+
+    הדרכה: בידקו מה צריכה להיות $\delta$ עבור כל אחד משני הצדדים והגדירו את ה־$\delta$ להיות המינימום של ערכים אלה.
+  \item הוכיחו לפי הגדרת הגבול של היינה ש־$\lim_{x\to3}f(x)=9$. (סעיף בונוס – 5 נקודות)
+\end{parts}
+\end{question}
+
+\begin{question}
+\begin{parts}
+  \item הוכיחו לפי הגדרת הגבול של היינה ש־$\lim_{x\to4}\frac{x^3-3x-\sqrt x+1}{2x^2+\sqrt x+17}=1$
+  \item תהי
+    \[ f(x)=\begin{cases}x^2+8 & x<2\\ 8x^2+2 & x\ge2\end{cases} \]
+    הוכיחו לפי הגדרת הגבול של היינה ש־$\lim_{x\to2}f(x)$ לא קיים.
+  \item הוכיחו לפי הגדרת הגבול של היינה ש־$\lim_{x\to1}\sin\left(\frac{1}{(x-1)^2}\right)$ לא קיים.
+\end{parts}
+\end{question}
+
+\begin{question}
+תהי $f:\R\to\R$. כזכור הגדרת הגבול לפי קושי היא שהגבול של $f(x)$ ב־$a\in\R$ הוא $L\in\R$ אם לכל $\epsilon>0$ קיים $\delta>0$ כך שלכל $x\in\R$ המקיים $0<|x-a|<\delta$ מתקיים $|f(x)-L|<\epsilon$.
+\begin{parts}
+  \item הראו שאם נשנה את $|f(x)-L|<\epsilon$ ל־$|f(x)-L|\le\epsilon$ מתקבלת הגדרה שקולה.
+  \item הראו שאם נשנה את $0<|x-a|<\delta$ ל־$0<|x-a|\le\delta$ מתקבלת הגדרה שקולה.
+  \item הראו שההגדרה \underline{לא שקולה} להגדרה בה נשנה את $\epsilon>0$ ל־$\epsilon\ge0$.
+  \item הראו שההגדרה \underline{לא שקולה} להגדרה בה נשנה את $\delta>0$ ל־$\delta\ge0$.
+  \item הראו שההגדרה \underline{לא שקולה} להגדרה בה נשנה את $0<|x-a|<\delta$ ל־$|x-a|<\delta$.
+\end{parts}
+
+הדרכה: בסעיף א' הוכיחו שכל פונקציה שמתכנסת לפי ההגדרה הרגילה בהכרח מתכנסת גם לפי ההגדרה המופיעה בסעיף א', ולהיפך, שכל פונקציה שמתכנסת לפי ההגדרה בסעיף א' בהכרח מתכנסת גם לפי ההגדרה הרגילה. כנ"ל בסעיף ב'.
+בסעיפים ג'–ה' תנו דוגמאות לפונקציות שמתכנסות לפי ההגדרה הרגילה ולא מתכנסות לפי ההגדרה בשינוי, או שמתכנסות לפי ההגדרה בשינוי אבל לא מתכנסות לפי ההגדרה הרגילה.
+\end{question}
+
+\end{document}
